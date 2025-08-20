@@ -1,0 +1,13 @@
+﻿data/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npz
+*.npy
+*.tar.gz
+__pycache__/
+outputs/
+runs/
+logs/
+*.log
